@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+logs/
+.env
+*.log
+.DS_Store
+*.h5
+*.keras
+.streamlit/
